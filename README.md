@@ -69,9 +69,9 @@ const sudhanshu = {
 
 <div align="center">
 
-<img height="180px" src="https://github-readme-stats.vercel.app/api?username=Sudhanshu-MD&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&count_private=true" />
+<!-- <img height="180px" src="https://github-readme-stats.vercel.app/api?username=Sudhanshu-MD&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&count_private=true" />
 &nbsp;&nbsp;
-<img height="180px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sudhanshu-MD&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8" />
+<img height="180px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sudhanshu-MD&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8" /> -->
 
 <br/><br/>
 
